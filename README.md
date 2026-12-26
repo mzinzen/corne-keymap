@@ -1,7 +1,3 @@
-# corne-keymap
-Name: corne-keymap
-Description: Keyboard layout for 36 key (3x5+5) Corne keyboard (CRKBD v4.1), optimised for writing Python code, Wolfram Mathematica code, and LaTeX.
-
 # QMK Corne layout
 Keyboard layout for the 36 key Corne v4.1. 
 
@@ -37,22 +33,22 @@ Ergonomics and my specific use-cases drive this keyboard layout. In particular, 
 
 
 ### Alpha layer
-![[alpha-layer.png]]
+![Alpha layer](keyboard-layers/alpha-layer.png)
 
 ### Number layer
-![[number-layer.png]]
+![Number layer](keyboard-layers/number-layer.png)
 
 ### Symbol layer
-![[symbols-layer.png]]
+![Symbols layer](keyboard-layers/symbols-layer.png)
 
 ### Function layer
-![[function-layer.png]]
+![Function layer](keyboard-layers/function-layer.png)
 
 ### Text editing layer
-![[text-layer.png]]
+![Text editing layer](keyboard-layers/text-layer.png)
 
 ### Navigation layer
-![[navigation-layer.png]]
+![Navigation layer](keyboard-layers/navigation-layer.png)
 
 
 > Note: The mouse layer alluded to by the leftmost thumb key is a work in progress.
