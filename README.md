@@ -55,4 +55,4 @@ Ergonomics and my specific use-cases drive this keyboard layout. In particular, 
 # Useful resources 
 - [Miryoku](https://github.com/manna-harbour/miryoku/)
 - Pascal Getreuer's [blog](https://getreuer.info/)
-- Credit to [ijprest](https://github.com/ijprest/keyboard-layout-editor?tab=License-1-ov-file)'s keymap visualisation tool ([website](https://www.keyboard-layout-editor.com/)) for the keymap images
+- Credit to [ijprest](https://github.com/ijprest/keyboard-layout-editor?tab=License-1-ov-file)'s [keymap visualisation tool](https://www.keyboard-layout-editor.com/) for the keymap images
