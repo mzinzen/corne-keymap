@@ -46,7 +46,8 @@ Symbols layer configured for Python, Mathematica, and LaTeX. Most text editors I
 
 This layer is placed on the right home thumb key as these are used more than numbers.
 
-> [!NOTE] I am not happy with the left-hand thumb keys with the brackets. I am currently experimenting with the right bracket on the left key to retain easy happy faces :), and Space on the middle key to avoid bracket mistypes when typing colon-space in quick succession. 
+> [!NOTE] 
+> I am not happy with the left-hand thumb keys with the brackets. I am currently experimenting with the right bracket on the left key to retain easy happy faces :), and Space on the middle key to avoid bracket mistypes when typing colon-space in quick succession. 
 
 ### Function layer
 ![Function layer](keyboard-layers/function-layer.png)
@@ -66,7 +67,8 @@ The home row includes a key to switch to the most recently used window (which is
 
 The thumb keys, in left to right order, are a drag mouse key, double click, and grid based mouse movement, all also using Neverclick.
 
-> [!NOTE] The mouse layer alluded to by the leftmost thumb key is a work in progress.
+> [!NOTE] 
+> The mouse layer alluded to by the leftmost thumb key is a work in progress.
 
 # Combos
 I have yet to experiment extensively with combos, but I have implemented a few so far:
