@@ -63,7 +63,7 @@ From left to right, the thumb cluster keys are used for right, left, and middle 
 ![Navigation layer](keyboard-layers/navigation-layer.png)
 The navigation layer is used for navigating the browser ([Firefox](https://www.firefox.com/en-GB/)) and the machine more generally (running Windows 10/11). 
 
-The home row includes a key to switch to the most recently used window (which is used very frequently with 2 displays to switch to interacting with the other display's open window), new tab, reopen the most recently closed tab, and reload tab. There is also a key to close the tab. On the top row there is a key to close all windows (and reopen them), enable task view, move left and right through open tabs in a window, and new window. On the bottom row is a key to select the page link, zoom in/out, and move backwards and forwards through a tab's history.
+The home row includes a key to switch to the most recently used window (which is used very frequently with 2 displays to switch to interacting with the other display's open window), new tab, reopen the most recently closed tab, and reload tab. There is also a key to close the tab. On the top row there is a key to minimise all windows (and reopen them), enter task view, move left and right through open tabs in a window, and new window. On the bottom row is a key to select the page link, zoom in/out, and move backwards and forwards through a tab's history.
 
 The thumb keys, in left to right order, are a drag mouse key, double click, and grid based mouse movement, all also using Neverclick.
 
