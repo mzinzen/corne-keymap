@@ -17,8 +17,8 @@ Ergonomics and my specific use-cases drive this keyboard layout. In particular, 
 - Colemak-DH as the alpha key layout. This keeps the fingers on the home row far more than QWERTY in English (Colemak-DH: ~68% vs QWERTY: ~37%). More modern layouts exist (e.g., [Gallium](https://github.com/GalileoBlues/Gallium/), [Graphite](https://github.com/rdavison/graphite-layout)) with better overall statistics, so this is subject to change.
 - Avoiding far reaches by using only using the keys directly above and below the home row, and the additional 3 inner keys for the index fingers. To make this work:
 	- HRMs (home row mods) are implemented in the Win-Alt-Ctrl-Shift configuration on the left and mirrored in the right such that the strongest finger, the index, is the most frequent used for Shift. All modifiers are used for cross-hand chords when possible.
-	- Cross-hand layers only, inspired by [Miryoku](https://github.com/manna-harbour/miryoku/).
 	- Keys traditionally on the outer rows, namely Esc, Tab, Enter, Backspace, and Delete are placed on the thumb keys.
+- Cross-hand layers only to avoid additional strain, inspired by [Miryoku](https://github.com/manna-harbour/miryoku/).
 - To avoid frequent reaches for the mouse, there is a text editing layer and a browser/desktop navigation layer. 
 ### Use-cases
 - Typing plain English
