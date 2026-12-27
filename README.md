@@ -30,28 +30,52 @@ Ergonomics and my specific use-cases drive this keyboard layout. In particular, 
 
 # Keymap
 ![All layers](keyboard-layers/all-layers.png)
-
+Full keymap including all layers and hold-tap behaviour.
 
 ### Alpha layer
 ![Alpha layer](keyboard-layers/alpha-layer.png)
+Colemak-DH is used for the alpha layer. Double tap the apostrophe to get quotation marks.
 
 ### Number layer
 ![Number layer](keyboard-layers/number-layer.png)
+A numpad is placed on the left hand with some of the less commonly used symbols surrounding.
 
 ### Symbol layer
 ![Symbols layer](keyboard-layers/symbols-layer.png)
+Symbols layer configured for Python, Mathematica, and LaTeX. Most text editors I use include auto-closure for brackets so the right brackets are combos with the left bracket and the middle left-hand thumb key.
+
+This layer is placed on the right home thumb key as these are used more than numbers.
+
+>Note: I am not happy with the left-hand thumb keys with the brackets. I am currently experimenting with the right bracket on the left key to retain easy happy faces :), and Space on the middle key to avoid bracket mistypes when typing colon-space in quick succession. 
 
 ### Function layer
 ![Function layer](keyboard-layers/function-layer.png)
+Function keys are placed in a numpad configuration accessed via the least ergonomic right thumb key as they are rarely used. There are also three additional F-keys to the left, and a Print Screen button to the right.
 
 ### Text editing layer
 ![Text editing layer](keyboard-layers/text-layer.png)
+Text editing layer features navigation, including arrows on the home row, and home, end, and move to the left/right of a word on the bottom layer. The cut/copy/paste buttons are in easy reach of the home row, with undo and redo also included on the top row. The top left key is used to enter navigation of Obsidian file trees, and the bottom left is used for bold as B is in an awkward place in the Colemak-DH layer.
+
+From left to right, the thumb cluster keys are used for right, left, and middle click. This is done via [Neverclick](https://www.neverclick.com/), which brings up hints on the screen that is then typed to click different elements.
 
 ### Navigation layer
 ![Navigation layer](keyboard-layers/navigation-layer.png)
+The navigation layer is used for navigating the browser ([Firefox](https://www.firefox.com/en-GB/)) and the machine more generally (running Windows 10/11). 
 
+The home row includes a key to switch to the most recently used window (which is used very frequently with 2 displays to switch to interacting with the other display's open window), new tab, reopen the most recently closed tab, and reload tab. There is also a key to close the tab. On the top row there is a key to close all windows (and reopen them), enable task view, move left and right through open tabs in a window, and new window. On the bottom row is a key to select the page link, zoom in/out, and move backwards and forwards through a tab's history.
+
+The thumb keys, in left to right order, are a drag mouse key, double click, and grid based mouse movement, all also using Neverclick.
 
 > Note: The mouse layer alluded to by the leftmost thumb key is a work in progress.
+
+# Combos
+I have yet to experiment extensively with combos, but I have implemented a few so far:
+| **Combo** | **Output** |
+| -------- | -------- |  
+| G + M     | CAPS_WORD |
+| { + Space |  } |
+| [ + Space | ] | 
+| ( + Space | ) |
 # Useful resources 
 - [Miryoku](https://github.com/manna-harbour/miryoku/)
 - Pascal Getreuer's [blog](https://getreuer.info/)
