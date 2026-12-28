@@ -1,6 +1,8 @@
 # QMK Corne layout
 Keyboard layout for the 36 key Corne v4.1. 
 
+![[all-layers.png]]
+
 The Corne (aka [CRKBD](https://github.com/foostan/crkbd)) is a split keyboard featuring 3x6 column-staggered columns, 3 thumb keys, and 2 additional keys on the innermost columns. Only 36 keys (3x5+3) are in use in this keymap.
 
 ### Hardware
@@ -29,9 +31,6 @@ Ergonomics and my specific use-cases drive this keyboard layout. In particular, 
 - Navigating Windows desktop/Firefox browser
 
 # Keymap
-![All layers](keyboard-layers/all-layers.png)
-Full keymap including all layers and hold-tap behaviour.
-
 ### Alpha layer
 ![Alpha layer](keyboard-layers/alpha-layer.png)
 Colemak-DH is used for the alpha layer. Double tap the apostrophe to get quotation marks.
